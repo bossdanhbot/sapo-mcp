@@ -24,7 +24,7 @@ Doanh thu là `total_price` của đơn không hủy: giá sau giảm giá của
 Cần Node.js 18 trở lên.
 
 ```bash
-git clone <địa chỉ repo này> sapo-mcp
+git clone https://github.com/bossdanhbot/sapo-mcp.git
 cd sapo-mcp
 npm install
 ```
